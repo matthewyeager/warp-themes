@@ -1,0 +1,26 @@
+name: Purple Tangerine
+accent: '#8855CC'
+cursor: '#F08030'
+background: '#F8F5F0'
+foreground: '#2A2A2A'
+details: lighter
+
+terminal_colors:
+  normal:
+    black:   '#2A2A2A'
+    red:     '#D4502A'
+    green:   '#2E6B3E'
+    yellow:  '#C07820'
+    blue:    '#5A3FA0'
+    magenta: '#8855CC'
+    cyan:    '#287860'
+    white:   '#C8C0B8'
+  bright:
+    black:   '#706860'
+    red:     '#E8602A'
+    green:   '#3A8A50'
+    yellow:  '#E89030'
+    blue:    '#7050C0'
+    magenta: '#A870E0'
+    cyan:    '#30906A'
+    white:   '#F8F5F0'
